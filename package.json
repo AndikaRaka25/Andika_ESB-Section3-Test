@@ -1,0 +1,24 @@
+{
+  "name": "saucedemo-e2e-tests",
+  "version": "1.0.0",
+  "description": "Playwright E2E Test Suite for SauceDemo - Technical Test ESB",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:login": "npx playwright test login.spec.ts",
+    "test:checkout": "npx playwright test checkout.spec.ts",
+    "test:sorting": "npx playwright test sorting.spec.ts",
+    "report": "npx playwright show-report"
+  },
+  "keywords": ["playwright", "e2e", "testing", "saucedemo"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0",
+    "dotenv": "^16.4.7"
+  }
+}
