@@ -1,10 +1,9 @@
 # SauceDemo E2E Test Suite
 
-Automated end-to-end test suite for the [SauceDemo](https://www.saucedemo.com/) sample e-commerce application, built with **Playwright** and **TypeScript**.
+Automated end-to-end test suite for the [SauceDemo](https://www.saucedemo.com/) sample e-commerce application.
 
-## 🏗️ Architecture
+## Architecture
 
-This project follows the **Page Object Model (POM)** design pattern with custom Playwright fixtures for clean, maintainable test code.
 
 ```
 tests/
@@ -25,7 +24,7 @@ tests/
 └── fixtures.ts               # Custom Playwright fixtures (DI for POMs)
 ```
 
-## 🚀 Setup & Installation
+## Setup & Installation
 
 ### Prerequisites
 
@@ -63,7 +62,7 @@ tests/
    STANDARD_PASSWORD=secret_sauce
    ```
 
-## ▶️ Running Tests
+## Running Tests
 
 ### Run all tests (headless)
 
@@ -97,7 +96,7 @@ npm run test:sorting     # Sorting Functionality tests
 npm run report
 ```
 
-## 🧪 Test Coverage
+## Test Coverage
 
 ### 1. Customer Login & Validation (`login.spec.ts`)
 
@@ -126,7 +125,7 @@ npm run report
 | Sort by "Price (high to low)"         | First item is the most expensive             |
 | Descending order verification         | All prices are in non-increasing order       |
 
-## 🔧 Technical Details
+##  Technical Details
 
 - **Framework:** Playwright v1.59+
 - **Language:** TypeScript
@@ -137,7 +136,7 @@ npm run report
 - **Price Assertion:** Uses `toBeCloseTo(value, 2)` for floating-point safety
 - **Reporting:** HTML report + list reporter for console output
 
-## 📝 Key Design Decisions
+## Key Design Decisions
 
 1. **`data-test` Selectors:** All page objects use `data-test` attribute selectors provided by SauceDemo, making tests resilient to CSS/layout changes.
 
